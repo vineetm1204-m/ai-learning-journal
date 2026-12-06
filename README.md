@@ -8,28 +8,28 @@
 ## 📊 Progress
 
 ```
-Day 133 / ∞   Topics covered: 10/41
-[███████░░░░░░░░░░░░░░░░░░░░░░░] 24%
-🔥 Current streak: 4 days
+Day 134 / ∞   Topics covered: 11/41
+[███████░░░░░░░░░░░░░░░░░░░░░░░] 26%
+🔥 Current streak: 5 days
 ```
 
 
 ## 📅 Latest Entry
 
-**Day 133 — Universal approximation theorem**
-🗓️ December 05, 2026
-📖 [Read entry →](journal/entries/day_133_universal-approximation-theorem.md)
+**Day 134 — Vanishing and exploding gradients in deep ANNs**
+🗓️ December 06, 2026
+📖 [Read entry →](journal/entries/day_134_vanishing-and-exploding-gradients-in-dee.md)
 
 
 ## 📚 Recent Entries
 
 | Day | Topic |
 |-----|-------|
+| 134 | [Vanishing And Exploding Gradients In Deep Anns](journal/entries/day_134_vanishing-and-exploding-gradients-in-deep-anns.md) |
 | 133 | [Universal Approximation Theorem](journal/entries/day_133_universal-approximation-theorem.md) |
 | 132 | [Feedforward Neural Networks Ann Architecture](journal/entries/day_132_feedforward-neural-networks-ann-architecture.md) |
 | 131 | [Learning Rate Schedules Step Decay Cosine Anneal](journal/entries/day_131_learning-rate-schedules-step-decay-cosine-anneal.md) |
 | 130 | [Regularization L1 L2 Dropout Batchnorm](journal/entries/day_130_regularization-l1-l2-dropout-batchnorm.md) |
-| 129 | [Weight Initialization Strategies Xavier He Rand](journal/entries/day_129_weight-initialization-strategies-xavier-he-rand.md) |
 
 [Browse all entries →](journal/entries/)
 
