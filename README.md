@@ -8,28 +8,28 @@
 ## 📊 Progress
 
 ```
-Day 135 / ∞   Topics covered: 12/41
-[████████░░░░░░░░░░░░░░░░░░░░░░] 29%
-🔥 Current streak: 1 days
+Day 136 / ∞   Topics covered: 13/41
+[█████████░░░░░░░░░░░░░░░░░░░░░] 31%
+🔥 Current streak: 2 days
 ```
 
 
 ## 📅 Latest Entry
 
-**Day 135 — Optimizers: SGD, Momentum, RMSProp, Adam, AdamW**
-🗓️ December 08, 2026
-📖 [Read entry →](journal/entries/day_135_optimizers:-sgd,-momentum,-rmsprop,-adam.md)
+**Day 136 — Hyperparameter tuning strategies**
+🗓️ December 09, 2026
+📖 [Read entry →](journal/entries/day_136_hyperparameter-tuning-strategies.md)
 
 
 ## 📚 Recent Entries
 
 | Day | Topic |
 |-----|-------|
+| 136 | [Hyperparameter Tuning Strategies](journal/entries/day_136_hyperparameter-tuning-strategies.md) |
 | 135 | [Optimizers Sgd Momentum Rmsprop Adam Adamw](journal/entries/day_135_optimizers-sgd-momentum-rmsprop-adam-adamw.md) |
 | 134 | [Vanishing And Exploding Gradients In Deep Anns](journal/entries/day_134_vanishing-and-exploding-gradients-in-deep-anns.md) |
 | 133 | [Universal Approximation Theorem](journal/entries/day_133_universal-approximation-theorem.md) |
 | 132 | [Feedforward Neural Networks Ann Architecture](journal/entries/day_132_feedforward-neural-networks-ann-architecture.md) |
-| 131 | [Learning Rate Schedules Step Decay Cosine Anneal](journal/entries/day_131_learning-rate-schedules-step-decay-cosine-anneal.md) |
 
 [Browse all entries →](journal/entries/)
 

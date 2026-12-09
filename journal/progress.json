@@ -1,5 +1,5 @@
 {
-  "day": 135,
+  "day": 136,
   "completed_topics": [
     "Perceptrons and the biological neuron analogy",
     "Activation functions: sigmoid, tanh, ReLU, Leaky ReLU, GELU",
@@ -12,8 +12,9 @@
     "Feedforward Neural Networks (ANN) architecture",
     "Universal approximation theorem",
     "Vanishing and exploding gradients in deep ANNs",
-    "Optimizers: SGD, Momentum, RMSProp, Adam, AdamW"
+    "Optimizers: SGD, Momentum, RMSProp, Adam, AdamW",
+    "Hyperparameter tuning strategies"
   ],
-  "streak": 1,
-  "last_date": "2026-12-08"
+  "streak": 2,
+  "last_date": "2026-12-09"
 }
