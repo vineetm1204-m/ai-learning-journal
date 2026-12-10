@@ -8,28 +8,28 @@
 ## 📊 Progress
 
 ```
-Day 136 / ∞   Topics covered: 13/41
-[█████████░░░░░░░░░░░░░░░░░░░░░] 31%
-🔥 Current streak: 2 days
+Day 137 / ∞   Topics covered: 14/41
+[██████████░░░░░░░░░░░░░░░░░░░░] 34%
+🔥 Current streak: 3 days
 ```
 
 
 ## 📅 Latest Entry
 
-**Day 136 — Hyperparameter tuning strategies**
-🗓️ December 09, 2026
-📖 [Read entry →](journal/entries/day_136_hyperparameter-tuning-strategies.md)
+**Day 137 — Convolutional layers: filters, stride, padding**
+🗓️ December 10, 2026
+📖 [Read entry →](journal/entries/day_137_convolutional-layers:-filters,-stride,-p.md)
 
 
 ## 📚 Recent Entries
 
 | Day | Topic |
 |-----|-------|
+| 137 | [Convolutional Layers Filters Stride Padding](journal/entries/day_137_convolutional-layers-filters-stride-padding.md) |
 | 136 | [Hyperparameter Tuning Strategies](journal/entries/day_136_hyperparameter-tuning-strategies.md) |
 | 135 | [Optimizers Sgd Momentum Rmsprop Adam Adamw](journal/entries/day_135_optimizers-sgd-momentum-rmsprop-adam-adamw.md) |
 | 134 | [Vanishing And Exploding Gradients In Deep Anns](journal/entries/day_134_vanishing-and-exploding-gradients-in-deep-anns.md) |
 | 133 | [Universal Approximation Theorem](journal/entries/day_133_universal-approximation-theorem.md) |
-| 132 | [Feedforward Neural Networks Ann Architecture](journal/entries/day_132_feedforward-neural-networks-ann-architecture.md) |
 
 [Browse all entries →](journal/entries/)
 
