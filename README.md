@@ -8,28 +8,28 @@
 ## 📊 Progress
 
 ```
-Day 140 / ∞   Topics covered: 17/41
-[████████████░░░░░░░░░░░░░░░░░░] 41%
-🔥 Current streak: 6 days
+Day 141 / ∞   Topics covered: 18/41
+[████████████░░░░░░░░░░░░░░░░░░] 43%
+🔥 Current streak: 1 days
 ```
 
 
 ## 📅 Latest Entry
 
-**Day 140 — Classic architectures: LeNet, AlexNet, VGG**
-🗓️ December 13, 2026
-📖 [Read entry →](journal/entries/day_140_classic-architectures:-lenet,-alexnet,-v.md)
+**Day 141 — ResNets and skip connections**
+🗓️ December 15, 2026
+📖 [Read entry →](journal/entries/day_141_resnets-and-skip-connections.md)
 
 
 ## 📚 Recent Entries
 
 | Day | Topic |
 |-----|-------|
+| 141 | [Resnets And Skip Connections](journal/entries/day_141_resnets-and-skip-connections.md) |
 | 140 | [Classic Architectures Lenet Alexnet Vgg](journal/entries/day_140_classic-architectures-lenet-alexnet-vgg.md) |
 | 139 | [Cnn Receptive Field And Spatial Hierarchy](journal/entries/day_139_cnn-receptive-field-and-spatial-hierarchy.md) |
 | 138 | [Pooling Layers Max Pooling Average Pooling](journal/entries/day_138_pooling-layers-max-pooling-average-pooling.md) |
 | 137 | [Convolutional Layers Filters Stride Padding](journal/entries/day_137_convolutional-layers-filters-stride-padding.md) |
-| 136 | [Hyperparameter Tuning Strategies](journal/entries/day_136_hyperparameter-tuning-strategies.md) |
 
 [Browse all entries →](journal/entries/)
 
