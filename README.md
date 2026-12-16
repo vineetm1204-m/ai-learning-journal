@@ -8,28 +8,28 @@
 ## 📊 Progress
 
 ```
-Day 141 / ∞   Topics covered: 18/41
-[████████████░░░░░░░░░░░░░░░░░░] 43%
-🔥 Current streak: 1 days
+Day 142 / ∞   Topics covered: 19/41
+[█████████████░░░░░░░░░░░░░░░░░] 46%
+🔥 Current streak: 2 days
 ```
 
 
 ## 📅 Latest Entry
 
-**Day 141 — ResNets and skip connections**
-🗓️ December 15, 2026
-📖 [Read entry →](journal/entries/day_141_resnets-and-skip-connections.md)
+**Day 142 — Transfer learning and fine-tuning with CNNs**
+🗓️ December 16, 2026
+📖 [Read entry →](journal/entries/day_142_transfer-learning-and-fine-tuning-with-c.md)
 
 
 ## 📚 Recent Entries
 
 | Day | Topic |
 |-----|-------|
+| 142 | [Transfer Learning And Fine Tuning With Cnns](journal/entries/day_142_transfer-learning-and-fine-tuning-with-cnns.md) |
 | 141 | [Resnets And Skip Connections](journal/entries/day_141_resnets-and-skip-connections.md) |
 | 140 | [Classic Architectures Lenet Alexnet Vgg](journal/entries/day_140_classic-architectures-lenet-alexnet-vgg.md) |
 | 139 | [Cnn Receptive Field And Spatial Hierarchy](journal/entries/day_139_cnn-receptive-field-and-spatial-hierarchy.md) |
 | 138 | [Pooling Layers Max Pooling Average Pooling](journal/entries/day_138_pooling-layers-max-pooling-average-pooling.md) |
-| 137 | [Convolutional Layers Filters Stride Padding](journal/entries/day_137_convolutional-layers-filters-stride-padding.md) |
 
 [Browse all entries →](journal/entries/)
 
