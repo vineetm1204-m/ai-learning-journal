@@ -8,28 +8,28 @@
 ## 📊 Progress
 
 ```
-Day 142 / ∞   Topics covered: 19/41
-[█████████████░░░░░░░░░░░░░░░░░] 46%
+Day 143 / ∞   Topics covered: 20/41
+[██████████████░░░░░░░░░░░░░░░░] 48%
 🔥 Current streak: 2 days
 ```
 
 
 ## 📅 Latest Entry
 
-**Day 142 — Transfer learning and fine-tuning with CNNs**
+**Day 143 — Data augmentation for image tasks**
 🗓️ December 16, 2026
-📖 [Read entry →](journal/entries/day_142_transfer-learning-and-fine-tuning-with-c.md)
+📖 [Read entry →](journal/entries/day_143_data-augmentation-for-image-tasks.md)
 
 
 ## 📚 Recent Entries
 
 | Day | Topic |
 |-----|-------|
+| 143 | [Data Augmentation For Image Tasks](journal/entries/day_143_data-augmentation-for-image-tasks.md) |
 | 142 | [Transfer Learning And Fine Tuning With Cnns](journal/entries/day_142_transfer-learning-and-fine-tuning-with-cnns.md) |
 | 141 | [Resnets And Skip Connections](journal/entries/day_141_resnets-and-skip-connections.md) |
 | 140 | [Classic Architectures Lenet Alexnet Vgg](journal/entries/day_140_classic-architectures-lenet-alexnet-vgg.md) |
 | 139 | [Cnn Receptive Field And Spatial Hierarchy](journal/entries/day_139_cnn-receptive-field-and-spatial-hierarchy.md) |
-| 138 | [Pooling Layers Max Pooling Average Pooling](journal/entries/day_138_pooling-layers-max-pooling-average-pooling.md) |
 
 [Browse all entries →](journal/entries/)
 
