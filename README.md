@@ -8,28 +8,28 @@
 ## 📊 Progress
 
 ```
-Day 144 / ∞   Topics covered: 21/41
-[███████████████░░░░░░░░░░░░░░░] 51%
-🔥 Current streak: 3 days
+Day 145 / ∞   Topics covered: 22/41
+[███████████████░░░░░░░░░░░░░░░] 53%
+🔥 Current streak: 4 days
 ```
 
 
 ## 📅 Latest Entry
 
-**Day 144 — Object detection: YOLO, R-CNN family overview**
-🗓️ December 17, 2026
-📖 [Read entry →](journal/entries/day_144_object-detection:-yolo,-r-cnn-family-ove.md)
+**Day 145 — Recurrent Neural Networks (RNN) unrolled through time**
+🗓️ December 18, 2026
+📖 [Read entry →](journal/entries/day_145_recurrent-neural-networks-(rnn)-unrolled.md)
 
 
 ## 📚 Recent Entries
 
 | Day | Topic |
 |-----|-------|
+| 145 | [Recurrent Neural Networks Rnn Unrolled Through T](journal/entries/day_145_recurrent-neural-networks-rnn-unrolled-through-t.md) |
 | 144 | [Object Detection Yolo R Cnn Family Overview](journal/entries/day_144_object-detection-yolo-r-cnn-family-overview.md) |
 | 143 | [Data Augmentation For Image Tasks](journal/entries/day_143_data-augmentation-for-image-tasks.md) |
 | 142 | [Transfer Learning And Fine Tuning With Cnns](journal/entries/day_142_transfer-learning-and-fine-tuning-with-cnns.md) |
 | 141 | [Resnets And Skip Connections](journal/entries/day_141_resnets-and-skip-connections.md) |
-| 140 | [Classic Architectures Lenet Alexnet Vgg](journal/entries/day_140_classic-architectures-lenet-alexnet-vgg.md) |
 
 [Browse all entries →](journal/entries/)
 
