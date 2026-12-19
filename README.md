@@ -8,28 +8,28 @@
 ## 📊 Progress
 
 ```
-Day 145 / ∞   Topics covered: 22/41
-[███████████████░░░░░░░░░░░░░░░] 53%
-🔥 Current streak: 4 days
+Day 146 / ∞   Topics covered: 23/41
+[████████████████░░░░░░░░░░░░░░] 56%
+🔥 Current streak: 5 days
 ```
 
 
 ## 📅 Latest Entry
 
-**Day 145 — Recurrent Neural Networks (RNN) unrolled through time**
-🗓️ December 18, 2026
-📖 [Read entry →](journal/entries/day_145_recurrent-neural-networks-(rnn)-unrolled.md)
+**Day 146 — BPTT: Backpropagation Through Time**
+🗓️ December 19, 2026
+📖 [Read entry →](journal/entries/day_146_bptt:-backpropagation-through-time.md)
 
 
 ## 📚 Recent Entries
 
 | Day | Topic |
 |-----|-------|
+| 146 | [Bptt Backpropagation Through Time](journal/entries/day_146_bptt-backpropagation-through-time.md) |
 | 145 | [Recurrent Neural Networks Rnn Unrolled Through T](journal/entries/day_145_recurrent-neural-networks-rnn-unrolled-through-t.md) |
 | 144 | [Object Detection Yolo R Cnn Family Overview](journal/entries/day_144_object-detection-yolo-r-cnn-family-overview.md) |
 | 143 | [Data Augmentation For Image Tasks](journal/entries/day_143_data-augmentation-for-image-tasks.md) |
 | 142 | [Transfer Learning And Fine Tuning With Cnns](journal/entries/day_142_transfer-learning-and-fine-tuning-with-cnns.md) |
-| 141 | [Resnets And Skip Connections](journal/entries/day_141_resnets-and-skip-connections.md) |
 
 [Browse all entries →](journal/entries/)
 
