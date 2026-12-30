@@ -8,28 +8,28 @@
 ## 📊 Progress
 
 ```
-Day 147 / ∞   Topics covered: 24/41
-[█████████████████░░░░░░░░░░░░░] 58%
+Day 148 / ∞   Topics covered: 25/41
+[██████████████████░░░░░░░░░░░░] 60%
 🔥 Current streak: 1 days
 ```
 
 
 ## 📅 Latest Entry
 
-**Day 147 — Long Short-Term Memory (LSTM) gates explained**
-🗓️ December 22, 2026
-📖 [Read entry →](journal/entries/day_147_long-short-term-memory-(lstm)-gates-expl.md)
+**Day 148 — Gated Recurrent Units (GRU)**
+🗓️ December 30, 2026
+📖 [Read entry →](journal/entries/day_148_gated-recurrent-units-(gru).md)
 
 
 ## 📚 Recent Entries
 
 | Day | Topic |
 |-----|-------|
+| 148 | [Gated Recurrent Units Gru](journal/entries/day_148_gated-recurrent-units-gru.md) |
 | 147 | [Long Short Term Memory Lstm Gates Explained](journal/entries/day_147_long-short-term-memory-lstm-gates-explained.md) |
 | 146 | [Bptt Backpropagation Through Time](journal/entries/day_146_bptt-backpropagation-through-time.md) |
 | 145 | [Recurrent Neural Networks Rnn Unrolled Through T](journal/entries/day_145_recurrent-neural-networks-rnn-unrolled-through-t.md) |
 | 144 | [Object Detection Yolo R Cnn Family Overview](journal/entries/day_144_object-detection-yolo-r-cnn-family-overview.md) |
-| 143 | [Data Augmentation For Image Tasks](journal/entries/day_143_data-augmentation-for-image-tasks.md) |
 
 [Browse all entries →](journal/entries/)
 
