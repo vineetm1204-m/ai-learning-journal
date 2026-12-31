@@ -1,5 +1,5 @@
 {
-  "day": 148,
+  "day": 149,
   "completed_topics": [
     "Perceptrons and the biological neuron analogy",
     "Activation functions: sigmoid, tanh, ReLU, Leaky ReLU, GELU",
@@ -25,8 +25,9 @@
     "Recurrent Neural Networks (RNN) unrolled through time",
     "BPTT: Backpropagation Through Time",
     "Long Short-Term Memory (LSTM) gates explained",
-    "Gated Recurrent Units (GRU)"
+    "Gated Recurrent Units (GRU)",
+    "Sequence-to-sequence models and encoder-decoder"
   ],
-  "streak": 1,
-  "last_date": "2026-12-30"
+  "streak": 2,
+  "last_date": "2026-12-31"
 }

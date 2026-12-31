@@ -8,28 +8,28 @@
 ## 📊 Progress
 
 ```
-Day 148 / ∞   Topics covered: 25/41
-[██████████████████░░░░░░░░░░░░] 60%
-🔥 Current streak: 1 days
+Day 149 / ∞   Topics covered: 26/41
+[██████████████████░░░░░░░░░░░░] 63%
+🔥 Current streak: 2 days
 ```
 
 
 ## 📅 Latest Entry
 
-**Day 148 — Gated Recurrent Units (GRU)**
-🗓️ December 30, 2026
-📖 [Read entry →](journal/entries/day_148_gated-recurrent-units-(gru).md)
+**Day 149 — Sequence-to-sequence models and encoder-decoder**
+🗓️ December 31, 2026
+📖 [Read entry →](journal/entries/day_149_sequence-to-sequence-models-and-encoder-.md)
 
 
 ## 📚 Recent Entries
 
 | Day | Topic |
 |-----|-------|
+| 149 | [Sequence To Sequence Models And Encoder Decoder](journal/entries/day_149_sequence-to-sequence-models-and-encoder-decoder.md) |
 | 148 | [Gated Recurrent Units Gru](journal/entries/day_148_gated-recurrent-units-gru.md) |
 | 147 | [Long Short Term Memory Lstm Gates Explained](journal/entries/day_147_long-short-term-memory-lstm-gates-explained.md) |
 | 146 | [Bptt Backpropagation Through Time](journal/entries/day_146_bptt-backpropagation-through-time.md) |
 | 145 | [Recurrent Neural Networks Rnn Unrolled Through T](journal/entries/day_145_recurrent-neural-networks-rnn-unrolled-through-t.md) |
-| 144 | [Object Detection Yolo R Cnn Family Overview](journal/entries/day_144_object-detection-yolo-r-cnn-family-overview.md) |
 
 [Browse all entries →](journal/entries/)
 
