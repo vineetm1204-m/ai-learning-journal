@@ -8,28 +8,28 @@
 ## 📊 Progress
 
 ```
-Day 150 / ∞   Topics covered: 27/41
-[███████████████████░░░░░░░░░░░] 65%
-🔥 Current streak: 3 days
+Day 151 / ∞   Topics covered: 28/41
+[████████████████████░░░░░░░░░░] 68%
+🔥 Current streak: 4 days
 ```
 
 
 ## 📅 Latest Entry
 
-**Day 150 — Attention mechanisms: self-attention and cross-attention**
-🗓️ January 01, 2027
-📖 [Read entry →](journal/entries/day_150_attention-mechanisms:-self-attention-and.md)
+**Day 151 — The Transformer architecture (Attention is All You Need)**
+🗓️ January 02, 2027
+📖 [Read entry →](journal/entries/day_151_the-transformer-architecture-(attention-.md)
 
 
 ## 📚 Recent Entries
 
 | Day | Topic |
 |-----|-------|
+| 151 | [The Transformer Architecture Attention Is All You](journal/entries/day_151_the-transformer-architecture-attention-is-all-you.md) |
 | 150 | [Attention Mechanisms Self Attention And Cross Att](journal/entries/day_150_attention-mechanisms-self-attention-and-cross-att.md) |
 | 149 | [Sequence To Sequence Models And Encoder Decoder](journal/entries/day_149_sequence-to-sequence-models-and-encoder-decoder.md) |
 | 148 | [Gated Recurrent Units Gru](journal/entries/day_148_gated-recurrent-units-gru.md) |
 | 147 | [Long Short Term Memory Lstm Gates Explained](journal/entries/day_147_long-short-term-memory-lstm-gates-explained.md) |
-| 146 | [Bptt Backpropagation Through Time](journal/entries/day_146_bptt-backpropagation-through-time.md) |
 
 [Browse all entries →](journal/entries/)
 

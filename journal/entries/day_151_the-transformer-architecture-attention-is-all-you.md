@@ -1,0 +1,109 @@
+# Day 151 — The Transformer architecture (Attention is All You Need)
+
+> 📅 January 02, 2027
+
+---
+
+## 🧠 Concept Explanation
+
+The Transformer, introduced in "Attention Is All You Need" (Vaswani et al., 2017), replaces recurrent and convolutional layers with a pure attention mechanism. At its core is the scaled dot‑product attention, which computes a weighted sum of value vectors where the weights are derived from the compatibility of query and key vectors. By projecting inputs into multiple heads, the model can attend to different representation subspaces simultaneously, capturing diverse syntactic and semantic relations. The architecture stacks identical encoder and decoder layers; each encoder layer contains a multi‑head self‑attention sub‑layer followed by a position‑wise feed‑forward network, both wrapped in residual connections and layer normalization. The decoder adds a cross‑attention sub‑layer that attends to the encoder output, enabling sequence‑to‑sequence tasks such as translation. Positional encodings, added to token embeddings, inject order information because attention itself is permutation invariant. During decoding, a causal mask prevents positions from attending to future tokens, ensuring autoregressive generation. The loss is typically cross‑entropy over the vocabulary, and techniques such as learning‑rate warm‑up and dropout further stabilize training. The result is a highly parallelizable model that scales to billions of parameters, forming the backbone of modern large language models like BERT, GPT, and T5.
+
+---
+
+## ✅ Key Points
+
+- Self‑attention computes context‑aware representations without recurrence.
+- Multi‑head attention lets the model focus on different linguistic aspects in parallel.
+- Encoder‑decoder stacks with residual connections and layer norm enable deep training.
+- Positional encodings provide sequence order to a permutation‑invariant attention.
+- Causal masking in the decoder guarantees autoregressive generation.
+
+---
+
+## 🏗️ Diagram / Formula
+
+```
+Encoder Layer          Decoder Layer
++----------------+    +-------------------+
+| Input Embedding|    | Output Embedding  |
+| + Positional   |    | + Positional      |
++-------+--------+    +--------+----------+
+        |                      |
+        v                      v
++----------------+    +-------------------+
+| Multi‑Head     |    | Masked Multi‑Head |
+| Self‑Attention |    | Self‑Attention    |
++-------+--------+    +--------+----------+
+        |                      |
+        v                      v
++----------------+    +-------------------+
+| Add & Norm     |    | Add & Norm        |
++-------+--------+    +--------+----------+
+        |                      |
+        v                      v
++----------------+    +-------------------+
+| Feed‑Forward   |    | Cross‑Attention   |
+| (FFN)          |    | (Encoder‑Decoder) |
++-------+--------+    +--------+----------+
+        |                      |
+        v                      v
++----------------+    +-------------------+
+| Add & Norm     |    | Add & Norm        |
++----------------+    +-------------------+
+```
+
+---
+
+## 💡 Real-World Analogy
+
+Think of the Transformer as a team of translators each reading the whole document at once, highlighting relevant passages (attention heads) and passing concise summaries (residual connections) to the next translator, rather than reading line‑by‑line.
+
+---
+
+## ⚠️ Common Mistakes
+
+- Forgetting to add positional encodings, causing the model to treat sequences as bags of tokens.
+- Using the same mask for encoder self‑attention and decoder cross‑attention, leaking future information.
+- Neglecting residual connections and layer normalization, leading to vanishing gradients in deep stacks.
+
+---
+
+## 🧪 Mini Experiment
+
+See [`experiments/day_151_the-transformer-architecture-attention-is-all-you.py`](../experiments/day_151_the-transformer-architecture-attention-is-all-you.py) — run it locally:
+
+```bash
+python journal/experiments/day_151_the-transformer-architecture-attention-is-all-you.py
+```
+
+---
+
+## 📚 Resources
+
+- [Attention Is All You Need (original paper)](https://arxiv.org/abs/1706.03762) `paper`
+- [The Illustrated Transformer (Jay Alammar)](https://jalammar.github.io/illustrated-transformer/) `article`
+
+---
+
+## 🧩 Quick Quiz
+
+**Q1.** What is the purpose of the causal mask in the decoder's self‑attention?
+  A. To prevent positions from attending to future tokens
+  B. To normalize attention scores across heads
+  C. To add positional information to embeddings
+  D. To reduce computational complexity
+
+<details><summary>Answer</summary>A</details>
+
+**Q2.** Which component allows the decoder to incorporate information from the encoder output?
+  A. Masked multi‑head self‑attention
+  B. Cross‑attention (encoder‑decoder attention)
+  C. Position‑wise feed‑forward network
+  D. Layer normalization
+
+<details><summary>Answer</summary>B</details>
+
+
+---
+
+*Generated by [AI Learning Journal](../../README.md) • Day 151 of ∞*
